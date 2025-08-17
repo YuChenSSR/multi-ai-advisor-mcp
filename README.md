@@ -3,6 +3,8 @@
 
 [![smithery badge](https://smithery.ai/badge/@YuChenSSR/multi-ai-advisor-mcp)](https://smithery.ai/server/@YuChenSSR/multi-ai-advisor-mcp)
 
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/YuChenSSR/multi-ai-advisor-mcp)](https://archestra.ai/mcp-catalog/yuchenssr__multi-ai-advisor-mcp)
+
 A Model Context Protocol (MCP) server that queries multiple Ollama models and combines their responses, providing diverse AI perspectives on a single question. This creates a "council of advisors" approach where Claude can synthesize multiple viewpoints alongside its own to provide more comprehensive answers.
 
 <a href="https://glama.ai/mcp/servers/@YuChenSSR/multi-ai-advisor-mcp">
