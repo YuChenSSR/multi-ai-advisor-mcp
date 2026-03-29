@@ -20,6 +20,10 @@ graph TD
     E --> F[Decision Made]
 ```
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/yuchenssr-multi-ai-advisor).
+
 ## Features
 
 - Query multiple Ollama models with a single question
