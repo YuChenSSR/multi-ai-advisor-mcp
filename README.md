@@ -1,3 +1,5 @@
+
+
 # Multi-Model Advisor
 ## (锵锵四人行)
 
@@ -180,7 +182,7 @@ If the tools don't appear in Claude:
 
 ### RAM is not enough
 
-Some managers' AI models may have chosen larger models, but there is not enough memory to run them. You can try specifying a smaller model (see the [Basic Usage](#basic-usage)) or upgrading the memory.
+Some manager's AI models may have chosen larger models, but there is not enough memory to run them. You can try specifying a smaller model (see the [Basic Usage](#basic-usage)) or upgrading the memory.
 
 ## License
 
